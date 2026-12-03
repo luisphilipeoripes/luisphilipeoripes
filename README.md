@@ -39,17 +39,15 @@
 
 ---
 
-## 👨‍💻 Sobre Mim
+## 👨‍💻 `// SOBRE_MIM.SYS`
 
-Olá! Sou o **Luis Philipe**, estudante de **Análise e Desenvolvimento de Sistemas (ADS)** no **2º semestre**, dedicado a construir uma base técnica sólida em desenvolvimento de software e engenharia de dados.
+> **`[SYSTEM_BRIEFING]`** — Operador **Luis Philipe** conectado. Em fase de construção de arquitetura técnica sólida em engenharia de software e dados, evoluindo além da sintaxe para projetar sistemas escaláveis e de **grande porte**.
 
-Meu foco é ir além da sintaxe das linguagens: busco compreender **arquitetura de sistemas, boas práticas de código, estruturação de bancos de dados e resolução de problemas reais** para evoluir rumo ao desenvolvimento de **projetos de grande porte**.
-
-- 🎓 **Formação:** Análise e Desenvolvimento de Sistemas — 2º Semestre
-- 💻 **Foco Principal:** Desenvolvimento Back-End, Lógica de Programação e Bancos de Dados Relacionais
-- 🌱 **Estudando Atualmente:** Python, Java (Programação Orientada a Objetos) e MySQL
-- 🎯 **Meta Profissional:** Consolidar experiência prática criando aplicações completas, escaláveis e bem estruturadas
-- 🤝 **Aberto a:** Conexões na área de tecnologia, troca de conhecimento, estudos em grupo e oportunidades de estágio
+- 🛰️ **`[SYS.EDU]` Formação:** Análise e Desenvolvimento de Sistemas — `2º Semestre // Em andamento`
+- ⚡ **`[CORE.FOCUS]` Núcleo Técnico:** Desenvolvimento Back-End, Lógica Algorítmica e Bancos de Dados Relacionais
+- 🧬 **`[DATA.STREAM]` Estudando Atualmente:** Python, Java (Programação Orientada a Objetos) e MySQL
+- 🚀 **`[MAIN.QUEST]` Meta Profissional:** Arquitetar e construir aplicações completas, escaláveis e de **grande porte**
+- 📡 **`[NET.LINK]` Conexões:** Aberto a networking tech, troca de conhecimento, projetos em equipe e oportunidades de estágio
 
 ---
 
