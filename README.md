@@ -1,96 +1,39 @@
-<!-- ==================== BANNER SUPERIOR ==================== -->
+<!-- ==================== CYBER BANNER SUPERIOR ==================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=220&section=header&text=Luis%20Philipe&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas%20%7C%20Python%2C%20Java%20%26%20MySQL&descAlignY=62&descSize=18" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:050816,50:3B0764,100:00F0FF&height=230&section=header&text=LUIS%20PHILIPE&fontSize=50&fontColor=00F0FF&animation=fadeIn&fontAlignY=38&desc=SYS.ARCHITECT%20%2F%2F%20ADS%202%C2%BA%20SEMESTRE%20%E2%80%A2%20PYTHON%20%E2%80%A2%20JAVA%20%E2%80%A2%20MYSQL&descAlignY=63&descSize=16&descColor=E2E8F0" />
 </div>
 
-<!-- ==================== TEXTO ANIMADO ==================== -->
+<!-- ==================== TERMINAL TYPING HUD ==================== -->
 <div align="center">
   <a href="https://github.com/luisphilipeoripes">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Estudante+de+ADS+%7C+2%C2%BA+Semestre;Desenvolvendo+base+s%C3%B3lida+em+Python%2C+Java+e+MySQL;Foco+em+L%C3%B3gica%2C+POO+e+Modelagem+de+Dados;Objetivo%3A+Arquitetar+e+construir+projetos+de+grande+porte" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=00F0FF&center=true&vCenter=true&width=720&lines=%5BSYS%5D+%3E+INITIALIZING+DEVELOPER+PROFILE...;%5BADS%5D+%3E+2%C2%BA+SEMESTRE+%7C%7C+ENGENHARIA+%26+L%C3%93GICA+DE+SOFTWARE;%5BSTACK%5D+%3E+PYTHON+%7C%7C+JAVA+(POO)+%7C%7C+MYSQL;%5BMISSION%5D+%3E+ARQUITETAR+E+CONSTRUIR+PROJETOS+DE+GRANDE+PORTE" alt="Terminal Typing HUD" />
   </a>
 </div>
 
 <br/>
 
-<!-- ==================== BADGES DE CONTATO E VISITAS ==================== -->
+<!-- ==================== HUD DE COMUNICAÇÃO & SINAL ==================== -->
 <div align="center">
   <a href="https://linkedin.com/in/[seu-linkedin]" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/COMMS_%2F%2F-LINKEDIN-050816?style=for-the-badge&logo=linkedin&logoColor=00F0FF&labelColor=0F172A" alt="LinkedIn" />
   </a>
   <a href="mailto:[seu-email@exemplo.com]">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/TRANSMISSION_%2F%2F-EMAIL-050816?style=for-the-badge&logo=gmail&logoColor=A855F7&labelColor=0F172A" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=luisphilipeoripes&label=Visitas%20no%20Perfil&color=2563EB&style=for-the-badge" alt="Contador de Visitas" />
-</div>
-
----
-
-## 👨‍💻 Sobre Mim
-
-Olá! Sou o **Luis Philipe**, estudante de **Análise e Desenvolvimento de Sistemas (ADS)** no **2º semestre**, dedicado a construir uma base técnica sólida em desenvolvimento de software e engenharia de dados.
-
-Meu foco é ir além da sintaxe das linguagens: busco compreender **arquitetura de sistemas, boas práticas de código, estruturação de bancos de dados e resolução de problemas reais** para evoluir rumo ao desenvolvimento de **projetos de grande porte**.
-
-- 🎓 **Formação:** Análise e Desenvolvimento de Sistemas — 2º Semestre
-- 💻 **Foco Principal:** Desenvolvimento Back-End, Lógica de Programação e Bancos de Dados Relacionais
-- 🌱 **Estudando Atualmente:** Python, Java (Programação Orientada a Objetos) e MySQL
-- 🎯 **Meta Profissional:** Consolidar experiência prática criando aplicações completas, escaláveis e bem estruturadas
-- 🤝 **Aberto a:** Conexões na área de tecnologia, troca de conhecimento, estudos em grupo e oportunidades de estágio
-
----
-
-## 🧠 O que estou construindo na minha base técnica
-
-| Pilar de Estudo | Foco Atual |
-| :--- | :--- |
-| **🐍 Python** | Lógica de programação, estruturas de dados, automação, manipulação de arquivos e fundamentos de back-end. |
-| **☕ Java** | Programação Orientada a Objetos (POO), classes, encapsulamento, herança, polimorfismo e estruturação de sistemas robustos. |
-| **🐬 MySQL** | Modelagem relacional (MER/DER), normalização, criação de tabelas, chaves primárias/estrangeiras e consultas SQL (`JOIN`, filtros, agregações). |
-| **🔧 Versionamento & Fluxo** | Controle de versão com Git, organização de repositórios no GitHub e documentação técnica clara. |
-
----
-
-## 🛠️ Stack Tecnológica & Ferramentas
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,mysql,git,github,vscode,linux&perline=7" alt="Tecnologias" />
+  <img src="https://komarev.com/ghpvc/?username=luisphilipeoripes&label=RADAR%20%2F%2F%20VISITAS&color=00F0FF&style=for-the-badge&labelColor=050816" alt="Radar de Visitas" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,50:00F0FF,100:050816&height=2" />
 </div>
 
----
+## ⚡ `// 01. NEURAL_PROFILE`
 
-## 📊 Estatísticas & Atividade no GitHub
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=luisphilipeoripes&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&locale=pt-br" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisphilipeoripes&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens Mais Usadas" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=luisphilipeoripes&theme=tokyonight&hide_border=true&locale=pt_BR" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=luisphilipeoripes&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de Contribuições" />
-</div>
-
----
-
-<!-- ==================== BANNER INFERIOR ==================== -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1E3A8A,100:0F172A&height=120&section=footer" />
-</div>
+```yaml
+IDENTITY   : Luis Philipe
+ROLE       : Software Developer in Training // ADS (2º Semestre)
+CORE_FOCUS : Back-End Engineering, POO & Relational Databases
+OBJECTIVE  : Evoluir para arquitetar e desenvolver sistemas de grande porte
+STATUS     : [ONLINE] — Compiling knowledge & building foundations
