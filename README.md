@@ -39,15 +39,17 @@
 
 ---
 
-## 👨‍💻 `// SOBRE_MIM.SYS`
+## 👨‍💻 Sobre Mim
 
-> **`[SYSTEM_BRIEFING]`** — Operador **Luis Philipe** conectado. Em fase de construção de arquitetura técnica sólida em engenharia de software e dados, evoluindo além da sintaxe para projetar sistemas escaláveis e de **grande porte**.
+Olá! Sou o **Luis Philipe**, estudante de **Análise e Desenvolvimento de Sistemas (ADS)** no **2º semestre**, dedicado a construir uma base técnica sólida em desenvolvimento de software e engenharia de dados.
 
-- 🛰️ **`[SYS.EDU]` Formação:** Análise e Desenvolvimento de Sistemas — `2º Semestre // Em andamento`
-- ⚡ **`[CORE.FOCUS]` Núcleo Técnico:** Desenvolvimento Back-End, Lógica Algorítmica e Bancos de Dados Relacionais
-- 🧬 **`[DATA.STREAM]` Estudando Atualmente:** Python, Java (Programação Orientada a Objetos) e MySQL
-- 🚀 **`[MAIN.QUEST]` Meta Profissional:** Arquitetar e construir aplicações completas, escaláveis e de **grande porte**
-- 📡 **`[NET.LINK]` Conexões:** Aberto a networking tech, troca de conhecimento, projetos em equipe e oportunidades de estágio
+Meu foco é ir além da sintaxe das linguagens: busco compreender **arquitetura de sistemas, boas práticas de código, estruturação de bancos de dados e resolução de problemas reais** para evoluir rumo ao desenvolvimento de **projetos de grande porte**.
+
+- 🎓 **Formação:** Análise e Desenvolvimento de Sistemas — 2º Semestre
+- 💻 **Foco Principal:** Desenvolvimento Back-End, Lógica de Programação e Bancos de Dados Relacionais
+- 🌱 **Estudando Atualmente:** Python, Java (Programação Orientada a Objetos) e MySQL
+- 🎯 **Meta Profissional:** Consolidar experiência prática criando aplicações completas, escaláveis e bem estruturadas
+- 🤝 **Aberto a:** Conexões na área de tecnologia, troca de conhecimento, estudos em grupo e oportunidades de estágio
 
 ---
 
@@ -100,9 +102,26 @@
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=luisphilipeoripes&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de Contribuições" />
 </div>
 
----
+<br/>
 
-<!-- ==================== BANNER FUTURISTA INFERIOR ==================== -->
+<!-- ==================== FECHAMENTO & HUD INFERIOR ==================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:00E5FF,25:1D4ED8,60:0F172A,100:070B19&height=130&section=footer&text=%2F%2F%20SYSTEM%20ONLINE%20%E2%80%A2%20BUILDING%20THE%20FUTURE%20%2F%2F&fontSize=15&fontColor=38BDF8&fontAlignY=66" />
+  <img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:00E5FF,100:0F172A&height=2" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1500&color=00E5FF&center=true&vCenter=true&width=640&height=35&lines=%5BSYS.LOG%5D+%3E+Perfil+carregado+com+sucesso...;%5BSYS.LOG%5D+%3E+Sinta-se+%C3%A0+vontade+para+explorar+os+reposit%C3%B3rios!;%5BSYS.LOG%5D+%3E+Bora+conectar+e+construir+projetos+de+grande+porte!" alt="System Log" />
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/TRANSMISSION-COMPLETE-0F172A?style=flat-square&logo=statuspage&logoColor=00E5FF&labelColor=1E293B" />
+  <img src="https://img.shields.io/badge/NETWORKING-OPEN_TO_CONNECT-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8&labelColor=1E293B" />
+  <img src="https://img.shields.io/badge/NEXT_STEP-BUILDING_THE_FUTURE-0F172A?style=flat-square&logo=rocket&logoColor=00E5FF&labelColor=1E293B" />
+</div>
+
+<!-- ==================== BANNER FUTURISTA DE DESPEDIDA ==================== -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:00E5FF,25:1D4ED8,60:0F172A,100:070B19&height=210&section=footer&text=OBRIGADO%20PELA%20VISITA!&fontSize=40&fontColor=FFFFFF&stroke=00E5FF&strokeWidth=1&animation=fadeIn&fontAlignY=63&desc=SYSTEM%20STANDBY%20%2F%2F%20CONECTE-SE%20COMIGO%20PARA%20PROJETOS%2C%20ESTUDOS%20%26%20IDEIAS&descAlignY=82&descSize=14&descColor=38BDF8" />
 </div>
