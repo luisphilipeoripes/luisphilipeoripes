@@ -1,18 +1,13 @@
-<!-- ==================== BANNER FUTURISTA SUPERIOR ==================== -->
+<!-- ==================== BANNER SUPERIOR (ADS) ==================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:070B19,40:0F172A,75:1D4ED8,100:00E5FF&height=235&section=header&text=LUIS%20PHILIPE&fontSize=52&fontColor=FFFFFF&stroke=00E5FF&strokeWidth=1&animation=fadeIn&fontAlignY=36&desc=SYS.DEV%20%2F%2F%20ADS%202%C2%BA%20SEMESTRE%20%E2%80%A2%20PYTHON%20%E2%80%A2%20JAVA%20%E2%80%A2%20MYSQL&descAlignY=58&descSize=16&descColor=38BDF8" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:1E3A8A,70:2563EB,100:0284C7&height=230&section=header&text=Luis%20Philipe&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas%20%E2%80%A2%202%C2%BA%20Semestre&descAlignY=58&descSize=18&descColor=BAE6FD" />
 </div>
 
-<!-- ==================== FAIXA HUD DE STATUS DO BANNER ==================== -->
+<!-- ==================== DETALHES DO CURSO & TRILHA ==================== -->
 <div align="center">
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-0F172A?style=flat-square&logo=statuspage&logoColor=00E5FF&labelColor=1E293B" />
-  <img src="https://img.shields.io/badge/CURSO-ADS_%2F%2F_2%C2%BA_SEMESTRE-0F172A?style=flat-square&logo=academia&logoColor=38BDF8&labelColor=1E293B" />
-  <img src="https://img.shields.io/badge/FOCO-BACK--END_%26_DADOS-0F172A?style=flat-square&logo=databricks&logoColor=00E5FF&labelColor=1E293B" />
-  <img src="https://img.shields.io/badge/OBJETIVO-PROJETOS_DE_GRANDE_PORTE-0F172A?style=flat-square&logo=rocket&logoColor=38BDF8&labelColor=1E293B" />
-</div>
-
-<div align="center">
-  <img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:00E5FF,100:0F172A&height=2" />
+  <img src="https://img.shields.io/badge/Curso-An%C3%A1lise_e_Desenvolvimento_de_Sistemas-1E3A8A?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Curso ADS" />
+  <img src="https://img.shields.io/badge/Per%C3%ADodo-2%C2%BA_Semestre-2563EB?style=for-the-badge&logo=bookstack&logoColor=white" alt="2º Semestre" />
+  <img src="https://img.shields.io/badge/Trilha-Back--End_%26_Banco_de_Dados-0284C7?style=for-the-badge&logo=databricks&logoColor=white" alt="Trilha Back-End e Dados" />
 </div>
 
 <br/>
@@ -102,26 +97,22 @@ Meu foco é ir além da sintaxe das linguagens: busco compreender **arquitetura 
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=luisphilipeoripes&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de Contribuições" />
 </div>
 
-<br/>
+---
 
-<!-- ==================== FECHAMENTO & HUD INFERIOR ==================== -->
+<!-- ==================== DETALHES DE ENCERRAMENTO (ADS) ==================== -->
 <div align="center">
-  <img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:00E5FF,100:0F172A&height=2" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1500&color=38BDF8&center=true&vCenter=true&width=680&height=35&lines=Acompanhe+minha+evolu%C3%A7%C3%A3o+em+An%C3%A1lise+e+Desenvolvimento+de+Sistemas!;Explore+os+reposit%C3%B3rios+de+Python%2C+Java+e+MySQL.;Vamos+nos+conectar+e+trocar+experi%C3%AAncias+na+%C3%A1rea+de+tecnologia!" alt="Mensagem de Encerramento" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1500&color=00E5FF&center=true&vCenter=true&width=640&height=35&lines=%5BSYS.LOG%5D+%3E+Perfil+carregado+com+sucesso...;%5BSYS.LOG%5D+%3E+Sinta-se+%C3%A0+vontade+para+explorar+os+reposit%C3%B3rios!;%5BSYS.LOG%5D+%3E+Bora+conectar+e+construir+projetos+de+grande+porte!" alt="System Log" />
+  <img src="https://img.shields.io/badge/ADS-Engenharia_de_Software_%26_Dados-1E3A8A?style=for-the-badge&logo=googlescholar&logoColor=white" alt="ADS" />
+  <img src="https://img.shields.io/badge/Objetivo-Projetos_de_Grande_Porte-2563EB?style=for-the-badge&logo=rocket&logoColor=white" alt="Objetivo" />
+  <img src="https://img.shields.io/badge/Networking-Aberto_a_Conex%C3%B5es_%26_Est%C3%A1gios-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="Networking" />
 </div>
 
+<!-- ==================== BANNER INFERIOR (OBRIGADO PELA VISITA) ==================== -->
 <div align="center">
-  <img src="https://img.shields.io/badge/TRANSMISSION-COMPLETE-0F172A?style=flat-square&logo=statuspage&logoColor=00E5FF&labelColor=1E293B" />
-  <img src="https://img.shields.io/badge/NETWORKING-OPEN_TO_CONNECT-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8&labelColor=1E293B" />
-  <img src="https://img.shields.io/badge/NEXT_STEP-BUILDING_THE_FUTURE-0F172A?style=flat-square&logo=rocket&logoColor=00E5FF&labelColor=1E293B" />
-</div>
-
-<!-- ==================== BANNER FUTURISTA DE DESPEDIDA ==================== -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:00E5FF,25:1D4ED8,60:0F172A,100:070B19&height=210&section=footer&text=OBRIGADO%20PELA%20VISITA!&fontSize=40&fontColor=FFFFFF&stroke=00E5FF&strokeWidth=1&animation=fadeIn&fontAlignY=63&desc=SYSTEM%20STANDBY%20%2F%2F%20CONECTE-SE%20COMIGO%20PARA%20PROJETOS%2C%20ESTUDOS%20%26%20IDEIAS&descAlignY=82&descSize=14&descColor=38BDF8" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,30:2563EB,65:1E3A8A,100:0F172A&height=210&section=footer&text=Obrigado%20pela%20visita!&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=62&desc=An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas%20%E2%80%A2%20Python%20%7C%20Java%20%7C%20MySQL&descAlignY=80&descSize=16&descColor=BAE6FD" />
 </div>
